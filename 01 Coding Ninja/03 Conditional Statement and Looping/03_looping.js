@@ -26,3 +26,30 @@
 //   i++;
 // } 
 
+/**------ Do While Loop -------*/
+// Guess the number.....
+// let randomNum = 12;
+// let guessNum;
+
+// do{
+//   guessNum = prompt('Guess the number');
+//   if(guessNum == randomNum){
+//     alert("Gussed Correctly")
+//   }else{
+//     alert("take another guess")
+//   }
+// }while(guessNum != randomNum);
+
+// find random number........
+// let randomNum = Math.round(Math.random() * 100);
+// console.log(randomNum);
+
+/**----- nested loop -------*/
+
+// for(let i = 2; i <= 10; i++){
+//   for(let j = 1; j <= 10; j++){
+//     let result = i * j;
+//     console.log(`${i} * ${j} = ${result}`);
+//   }
+//   console.log("\n");
+// }

@@ -391,24 +391,105 @@ prime or not
 // console.log(checkPrime(10));
 
 /**-----Q.22 Composite Number -------*/
-let checkComposite = (num) => {
-  let isComposite = false;
-  if(num <= 1){
-    return false;
-  }else{
-   for(let i = 2; i < num; i++){
-    if(num % i === 0){
-      return true
-    }
-   }
+// let checkComposite = (num) => {
+//   let isComposite = false;
+//   if(num <= 1){
+//     return false;
+//   }else{
+//    for(let i = 2; i < num; i++){
+//     if(num % i === 0){
+//       return true
+//     }
+//    }
+//   }
+//   return isComposite;
+// }
+
+// console.log(checkComposite(4));
+
+// console.log(checkComposite(7));
+
+// console.log(checkComposite(9));
+
+// console.log(checkComposite(1));
+
+/**------Q.23 
+Create a Compound Interest program that calculates the total amount accumulated after a certain period based on the following attributes:
+a. principalAmount: The principal value deposited
+
+b. annualInterestRate: Interest rate per year(expressed as a decimal).
+
+c.  numberOfYears: Period for which interest has to be given. 
+*/
+// let compoundInterest = (principalAmount, annualInterestRate, numberOfYears) => {
+//   let answer = principalAmount;
+//   let year = 1;
+
+//   while (year <= numberOfYears) {
+//     let interest = annualInterestRate * answer;
+
+//     answer += interest;
+
+//     year++;
+//   }
+
+//   return answer;
+// };
+
+// console.log(compoundInterest(500, 0.08, 5));
+
+/**---------Q.24 
+Sum of all prime numbers
+-----------*/
+// let sumOfPrimeNumbers = (num) => {
+// let answer = 0;
+// for (i = 2; i <= num; i++){
+//   let isPrime = true;
+//   for(j = 2; j < i; j++){
+//     if(i % j === 0){
+//       isPrime = false;
+//       break;
+//     }
+//   }
+//   if(isPrime){
+//     answer += i
+//   }
+// }
+// return answer;
+// }
+// console.log(sumOfPrimeNumbers(50));
+
+/**--------Q.25 
+You run an e-commerce website where you offer different discounts based on the amount purchased by the customer.
+Create a program that calculates the discount offer depending on the given amount and stores the calculated discount in the discount variable
+----------*/
+
+let calculator = (amount) => {
+  let discount;
+  switch(true){
+    case (typeof amount !== 'number' || amount < 0 || !Number.isFinite(amount)) : 
+    discount = "Invalid Input.";
+    break;
+
+    case (amount < 500) :
+      discount = "No Discount.";
+      break;
+
+    case (amount >= 500 && amount < 1000) :
+      discount = "10% Discount.";
+      break;
+    case (amount >= 1000 && amount < 2000) :
+      discount = "20% Discount.";
+      break;
+    case (amount >= 2000 && amount < 4000) :
+      discount = "30% Discount.";
+      break;
+    case (amount >= 4000 && amount < 5000) :
+      discount = "40% Discount.";
+    case (amount >= 5000) :
+      discount = "50% Discount.";        
   }
-  return isComposite;
+  return discount;
 }
 
-console.log(checkComposite(4));
-
-console.log(checkComposite(7));
-
-console.log(checkComposite(9));
-
-console.log(checkComposite(1));
+console.log(calculator(400));
