@@ -463,33 +463,94 @@ Sum of all prime numbers
 You run an e-commerce website where you offer different discounts based on the amount purchased by the customer.
 Create a program that calculates the discount offer depending on the given amount and stores the calculated discount in the discount variable
 ----------*/
+// let calculator = (amount) => {
+//   let discount;
+//   switch(true){
+//     case (typeof amount !== 'number' || amount < 0 || !Number.isFinite(amount)) : 
+//     discount = "Invalid Input.";
+//     break;
 
-let calculator = (amount) => {
-  let discount;
-  switch(true){
-    case (typeof amount !== 'number' || amount < 0 || !Number.isFinite(amount)) : 
-    discount = "Invalid Input.";
-    break;
+//     case (amount < 500) :
+//       discount = "No Discount.";
+//       break;
 
-    case (amount < 500) :
-      discount = "No Discount.";
-      break;
+//     case (amount >= 500 && amount < 1000) :
+//       discount = "10% Discount.";
+//       break;
+//     case (amount >= 1000 && amount < 2000) :
+//       discount = "20% Discount.";
+//       break;
+//     case (amount >= 2000 && amount < 4000) :
+//       discount = "30% Discount.";
+//       break;
+//     case (amount >= 4000 && amount < 5000) :
+//       discount = "40% Discount.";
+//     case (amount >= 5000) :
+//       discount = "50% Discount.";        
+//   }
+//   return discount;
+// }
 
-    case (amount >= 500 && amount < 1000) :
-      discount = "10% Discount.";
-      break;
-    case (amount >= 1000 && amount < 2000) :
-      discount = "20% Discount.";
-      break;
-    case (amount >= 2000 && amount < 4000) :
-      discount = "30% Discount.";
-      break;
-    case (amount >= 4000 && amount < 5000) :
-      discount = "40% Discount.";
-    case (amount >= 5000) :
-      discount = "50% Discount.";        
-  }
-  return discount;
-}
+// console.log(calculator(400));
 
-console.log(calculator(400));
+/**--------Q.26
+Write a function (already given in the starter code as 'main') to determine if a patient has a fever based on their body temperature. The temperature is given in Fahrenheit, and you need to convert it to Celsius to make the determination.
+ */
+// function main(tempF) {
+//   let result;
+//   // Step 1: Convert Fahrenheit to Celsius
+//   let convertedCelsius = (tempF - 32) * 5 / 9;
+//   // Step 2: Check temperature
+//   if (convertedCelsius >= 37) {
+//     result = `You have a fever! Your temperature is ${convertedCelsius.toFixed(1)}°C.`;
+//   } else {
+//     result = `You don't have a fever! Your temperature is ${convertedCelsius.toFixed(1)}°C.`;
+//   }
+//   return result;
+// }
+
+
+/**-------Q.27 
+You are given a positive integer num. Your task is to calculate the sum of all its factors and store this sum in the variable answer. A factor is a number that divides num without leaving any remainder.
+*/
+// function sumOfFactorial(num) {
+//   let answer = 0;
+//   for (let i = 1; i <= num; i++) {
+//       if (num % i === 0) {
+//           answer += i;
+//       }
+//   }
+//   return answer;
+// }
+// console.log(sumOfFactorial(6));
+
+/**--------Q.27 
+ Create a JavaScript function called lastDigit that takes two numbers, num1 and num2, as arguments. The function should determine whether the last digit of both numbers is equal. If the last digits are equal, the function should return true; otherwise, it should return false.
+--------*/
+// function lastDigit (num1, num2){
+//  let lastNum1 = num1 % 10;
+//  let lastNum2 = num2 % 10;
+//  if(lastNum1 === lastNum2){
+//   return true
+//  }else{
+//   return false
+//  }
+// }
+
+// console.log(lastDigit(29, 19)); // true
+// console.log(lastDigit(12, 24)); // false
+
+/**------ 
+ Develop a JavaScript function called commonDigits that accepts two positive integers, num1, and num2, as parameters. The function should determine whether the numbers have an equal number of digits or not. If they have an equal number of digits then store true in the answer else store false.
+*/
+// function  commonDigits(num1, num2) {
+//   let numOfDigit1 = String(num1).length;
+//   let numOfDigit2 = String(num2).length;
+//   if(numOfDigit1 === numOfDigit2){
+//     return true;
+//   }else{
+//     return false
+//   }
+// }
+// console.log(commonDigits(78574, 78392));
+// console.log(commonDigits(74847, 781));
