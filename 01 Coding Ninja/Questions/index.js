@@ -540,7 +540,7 @@ You are given a positive integer num. Your task is to calculate the sum of all i
 // console.log(lastDigit(29, 19)); // true
 // console.log(lastDigit(12, 24)); // false
 
-/**------ 
+/**------Q.28
  Develop a JavaScript function called commonDigits that accepts two positive integers, num1, and num2, as parameters. The function should determine whether the numbers have an equal number of digits or not. If they have an equal number of digits then store true in the answer else store false.
 */
 // function  commonDigits(num1, num2) {
@@ -554,3 +554,36 @@ You are given a positive integer num. Your task is to calculate the sum of all i
 // }
 // console.log(commonDigits(78574, 78392));
 // console.log(commonDigits(74847, 781));
+
+/**-------Q.29 
+calculate Occurrences of character....................
+*/
+// let str = "JavaScript is an amazing language";
+// let charToFind = 'a'
+
+// function countChar (str, char){
+//   let charCount = 0;
+//   for(let i = 0; i < str.length; i++){
+//     if(str.charAt(i) === char){
+//       charCount++;
+//     }
+//   }
+//   console.log(`Occurrences of character ${char} is: ${charCount}`);
+// }
+
+// countChar(str, charToFind);
+
+/**-------Q.30 
+calcalculate number of words present in the string
+----------*/
+// let str = "JavaScript is an amazing language";
+// let wordsCount = 0;
+// for(let i = 0; i < str.length; i++){
+//   if(str.charAt(i) === ' '){
+//     continue
+//   }else{
+//     wordsCount++;
+//   }
+// }
+// console.log(`Number of words who pesent in string is ${wordsCount}`);
+
