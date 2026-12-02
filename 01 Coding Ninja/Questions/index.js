@@ -1,7 +1,6 @@
 /**---------Q.1 
  Write a JavaScript program that creates a simple JavaScript program that manipulates strings using various string methods. 
  --------------*/
-
 // let conctString = (str1, str2) => {
 //   let concat = str1.concat(str2)
 //   return concat;
@@ -18,7 +17,6 @@
 /**---------Q.2 
  Write a program to calculate the area of the rectangle for the given dimension (len and wid). Store the area in the result variable. 
  ----------*/
-
 // let areaOfRectangle = (len, wid)=>{
 // let result = len * wid;
 // return result;
@@ -36,7 +34,6 @@
 /**---------------Q.4 
  Now build a calculator application, and we have to implement basic arithmetic operations. Write a JavaScript program that takes two numbers as input, performs addition, subtraction, multiplication, and division, and displays the results. 
  --------------*/
-
 // let addition = (num1, num2) => {
 //   let answer;
 //   answer = parseFloat(num1) + parseFloat(num2);
@@ -69,7 +66,6 @@
 /**-------------Q.5 
  Develop a program to calculate the area of a triangle. The program takes the base and height of a triangle as input and calculates the area using the appropriate arithmetic operators for multiplication and division. 
  -----------*/
-
 // let areaOfTriangle = (base, height) => {
 //   let result;
 //   result = 1/2 * base * height;
@@ -208,7 +204,6 @@
 //   }else{
 //     console.log("valid email");
 //   }
-
 
 /**----Q.14 
  You have already completed the email validation program using "||" operator. Now modify the code and rewrite the conditions to validate the email using the "&&" operator.
@@ -368,7 +363,6 @@ Print even or odd
 /**-----Q.21 
 prime or not
 ----------*/
-
 // let checkPrime = (num) => {
 //   let isPrime = true;
 //   if(num <= 1){
@@ -587,3 +581,116 @@ calcalculate number of words present in the string
 // }
 // console.log(`Number of words who pesent in string is ${wordsCount}`);
 
+/**-------Q.31 
+ You're building a basic expense tracker program. The idea is to add new expenses, provided as a number, to the existing array of expenses. After doing this, the program should give you the updated array.
+-----------*/
+// let originalExpenseArray = [340, 567, 434, 653];
+// let newExpense = 543;
+
+// function addExpense (originalExpenseArray, newExpense){
+//   originalExpenseArray.push(newExpense);
+//   return originalExpenseArray;
+// }
+
+// addExpense(originalExpenseArray, newExpense);
+// console.log(originalExpenseArray);
+
+/**-------Q.32 
+Design a JavaScript function named findDuplicate to identify and extract all duplicate elements from an array. The function should accept an array as a parameter and create a new array containing only the duplicate elements found in the input array. The resulting array should be returned.
+*/
+// let arr = [4,56,54,3,56,36,54];
+
+// function findDuplicate(arr){
+//   let duplicateArr = [];
+// for(let i = 0; i < arr.length; i++){
+//   for(let j = i+1; j < arr.length; j++){
+//     if(arr[i] === arr[j] && !duplicateArr.includes(arr[i])){
+//       duplicateArr.push(arr[i])
+//     }
+//   }
+// }
+// return duplicateArr;
+// }
+
+// console.log(findDuplicate(arr));
+
+/**------Q. 33 
+You have been provided with two arrays your task is to merge both arrays while removing the duplicate elements from the merged array.
+*/
+// arr1= [1,2,3,4,5,6,7];
+// arr2 = [5,6,7,8,9];
+
+// function mergeArray(arr1, arr2){
+//   let mergeArray = arr1.concat(arr2);
+//   let uniqueArray = [];
+//   for(let i = 0; i < mergeArray.length; i++){
+//     if(!uniqueArray.includes(mergeArray[i])){
+//      uniqueArray.push(mergeArray[i])
+//     }
+//   }
+//   return uniqueArray;
+// }
+
+// console.log(mergeArray(arr1, arr2));
+
+
+/**--------Q. 34 
+You are tasked with creating a program that processes an array of positive integers. Your goal is to find the sum of all even numbers in the array, but you need to implement a special condition: if you encounter a number that is a multiple of 5, you should skip it and move on to the next element without including it in the sum.
+*/
+// function sumOfArray(arr){
+//   let evenNumArr = [];
+//   let sumOfEvenNum = 0 
+//   for(let i = 0; i < arr.length; i++){
+//     if(arr[i] % 2 === 0){
+//       evenNumArr.push(arr[i])
+//     }
+//   }
+//   for(let i = 0; i < evenNumArr.length; i++){
+//     if(evenNumArr[i] % 5 !== 0){
+//       sumOfEvenNum += evenNumArr[i];
+//     }
+//   }
+//    return sumOfEvenNum;
+// }
+// console.log(sumOfArray([1,6,8,3,5,20,10]));
+
+/**--------Q. 35
+ You are assigned the task of developing a program to count the number of words in a given string. Count and return the number of words present in the string.
+*/
+// function conutWords(words){
+//   let count = 0;
+// for(let i = 0; i < words.length; i++){
+//    if(words[i] !== ' ' && (i === 0 || words[i - 1] === ' ')){
+//      count++
+//    }
+// }
+// return count;
+// }
+
+// console.log(conutWords('I am a Ninja Coder'));
+
+/**-------Q. 36 
+You have been given an array and a number. Your task is to find the number in the array and return the index of that number. If the element is not present in the array return -1
+*/
+// function findTheNumber(arr, element){
+//   let answer = -1;
+//   for(let i = 0; i < arr.length; i++){
+//    if(arr[i] === element){
+//     answer = i
+//    }
+//   }
+//   return answer;
+// }
+// console.log(findTheNumber([23,43,67,89,62,29], 67));
+
+/**-------Q.37 
+ You have been given a string your task is to reverse and return the updated string
+*/
+// function reverseString(str){
+//   let reverseStr = '';
+//   for(let i = str.length - 1; i >= 0; i--){
+//     reverseStr += str[i]
+//   }
+//    return reverseStr;
+// }
+// console.log(reverseString('Hello'));
