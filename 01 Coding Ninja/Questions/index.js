@@ -694,3 +694,12 @@ You have been given an array and a number. Your task is to find the number in th
 //    return reverseStr;
 // }
 // console.log(reverseString('Hello'));
+
+/**-------Q.38
+what will be the output of this
+ */
+// function multiply(a, b) {
+//   return a*b;
+// };
+// console.log(multiply); //f multiply(a,b){return a*b;}
+
