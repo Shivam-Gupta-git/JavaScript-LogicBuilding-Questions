@@ -716,3 +716,100 @@ What will be the output
 //   console.log(x + y + z);
 // }
 // outer() // 60 ReferenceError: y is not defined
+
+/**----------Q.40 
+What will be the output
+*/
+// let result = (()=> {
+//   let x = 5;
+//   return ()=> {
+//     x += 1;
+//     return x
+//   }
+// })();
+// console.log(result); // [Function (anonymous)]
+
+/**----------Q.41 
+What will be the output
+*/
+// var x = 10;
+// (function(){
+//   console.log(x);
+// })(); //10
+
+/**----------Q.42 
+What will be the output
+*/
+// var counter = (function(){
+//   var count = 0;
+//   return {
+//     increment: function(){
+//       count ++;
+//     },
+//     getCount: function(){
+//       return count;
+//     }
+//   }
+// })();
+
+// counter.increment();
+// counter.increment();
+// console.log(counter.getCount()); // 2
+
+/**--------Q.43 
+Create a Counter system using an Immediately Invoked Function Expression (IIFE) to encapsulate a private variable and provide methods to interact with it. The system should include two methods, increment and decrement, which will increase and decrease the count respectively and return messages displaying the updated count.
+*/
+// function main() {
+//   const counter = (function () {
+
+//     // Define the private variable
+//     let count = 0;
+
+//     // Define the Increment function
+//     let increment = function () {
+//       count++;
+//       return `Count after increment: ${count}`;
+//     };
+
+//     // Define the Decrement function
+//     let decrement = function () {
+//       count--;
+//       return `Count after decrement: ${count}`;
+//     };
+
+//     // Return both functions
+//     return {
+//       increment,
+//       decrement
+//     };
+
+//   })();
+
+//   return counter;
+// }
+
+// main();
+
+
+/**------Q.44
+In the given code removeVowels is an impure function that is used to remove all the vowels from the value property of obj.
+
+But the removeVowels modify the original object and you don't want that.
+
+Refactor the code to make it a pure function so that instead of modifying the original object, it returns a new Object with a modified value.
+*/
+// function removeVowels(obj) {
+//   let newObj = {
+//     ...obj,
+//     value: obj.value.replace(/[aeiou]/gi, "")
+//   };
+
+//   return newObj;
+// }
+
+// let strObj = { value: "Hello World" };
+
+// let newObj = removeVowels(strObj);
+
+// console.log(strObj.value); // Hello World
+// console.log(newObj.value); // Hll Wrld
