@@ -703,3 +703,16 @@ what will be the output of this
 // };
 // console.log(multiply); //f multiply(a,b){return a*b;}
 
+/**----------Q.39 
+What will be the output
+*/
+// function outer(){
+//   let x = 10;
+//   if(true){
+//     let y = 20;
+//     var z = 30;
+//     console.log(x + y + z);
+//   }
+//   console.log(x + y + z);
+// }
+// outer() // 60 ReferenceError: y is not defined

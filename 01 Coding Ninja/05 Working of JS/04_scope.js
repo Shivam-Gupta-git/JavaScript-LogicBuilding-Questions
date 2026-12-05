@@ -30,3 +30,81 @@
 // console.log(z); // 30
 // console.log(x); // ReferenceError
 // console.log(y); // ReferenceError
+
+/**4. Scope Chain */
+// let a = 'global';
+// function outer(){
+//   let b = 'outer';
+
+//   function inner(){
+//     let c = 'inner';
+//     console.log(a, b, c);
+//   }
+//   inner();
+// }
+// outer();
+
+// Example: 2-----------------------------
+// let userName = 'rohan';
+// function show(){
+//   let a = 'inner';
+//   console.log(a); // inner
+// }
+// show();
+// console.log(userName); // rohan
+
+// Example: 3
+// function bad(){
+//   oops = 5;  // let/const/var nahi likha
+// }
+// bad();
+// console.log(oops); // 5 (global ban gaya!)
+
+// Example: 3------------------
+// var a = 10;
+// let b = 20;
+// const c = 30;
+
+// function print(){
+//   var a = 'ten';
+//   let b = 'twenty';
+
+//   console.log('*********** Inside Print Function **********');
+//   console.log(a); // ten
+//   console.log(b); // twenty
+//   console.log(c); // 30
+
+//   console.log('******** ********');
+
+//   function innerFunction(){
+//     var a = 'inner10';
+//     console.log('******* inside Inner10 Function **********');
+//     console.log(a); // inner10
+//     console.log(b); // twenty
+//     console.log(c); // 30
+//   }
+//   innerFunction()
+// }
+// console.log('********* globl variable print ************');
+// console.log(a); // 10
+// console.log(b); // 20
+// console.log(c); // 30
+// print()
+
+/**------- more the let, var and const -----------*/
+// var a = 10;
+// console.log(a); // 10
+
+// var a = 20;
+// console.log(a); // 20 (in var redecleration is allow after declear in same scope)
+
+// let b = 20; 
+// console.log(b); // 20
+
+// let b = 50;
+// console.log(b); // SyntaxError (in let redecleration is not allow after decleration in same scope)
+
+// Q. what will be the output
+// var x = 10;
+// let x = 10;
+// console.log(x)
