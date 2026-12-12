@@ -813,3 +813,88 @@ Refactor the code to make it a pure function so that instead of modifying the or
 
 // console.log(strObj.value); // Hello World
 // console.log(newObj.value); // Hll Wrld
+
+/**
+1. Implement the customMap function without using any built-in higher-order functions (like map, forEach, etc.).
+2. The function should take in two parameters: array (an array of numbers) and callbackFn (A function that takes a number as an argument and returns a transformed number.).
+3. The customMap function should iterate over each element of the input array.
+4. For each element, it should apply the callbackFn to generate a modified value.
+6. The modified values should be stored in a new array, which will be returned after all elements have been processed.
+7. The customMap function should return the new array containing all the modified values.
+8. The callbackFn could be anything, for e.g., square(a function that returns the square of the number passes to it), double(a function that returns the double of a number), etc.
+ */
+// function main(){
+//   const arr = [2, 4, 6, 2, 7, 8];
+
+//   function customeMap(arr, callback){
+//     let newArr = [];
+//     for(let i = 0; i < arr.length; i++){
+//       let result = callback(arr[i]);
+
+//       newArr.push(result);
+//       return newArr;
+//     }
+//   }
+//   return customeMap
+// }
+
+// const customMap = main();
+
+// function square(num) {
+
+//   return num * num;
+
+// }
+
+// console.log(customMap([2, 3, 4], square));
+
+
+/**
+Problem statement
+Write a curried function called applyDiscount to calculate the discounted price of a product. The outer function should take the discount percentage as a parameter, and it should return an inner function that accepts the price of the product. The inner function should calculate and return the discounted price rounded to two decimal places.
+
+Use currying to create reusable discount functions, such as a 10% discount or a 50% discount, that can be applied to multiple products.
+
+Expected Input
+const tenPercentOff = applyDiscount(10);
+tenPercentOff(100);
+tenPercentOff(200);
+const fiftyPercentOff = applyDiscount(50);
+fiftyPercentOff(100);
+fiftyPercentOff(300);
+Expected Output:
+90.00
+180.00
+50.00
+150.00
+
+Test Cases:
+Verify that the applyDiscount function is properly defined and available.
+Check if the curried function returns an inner function
+Check the calculation of discounted price for 10%, 20%, 50%, etc. discounts.
+
+Note:
+The returned price should always be rounded to two decimal places using the toFixed(2) method.
+Ensure the outer function returns an inner function, demonstrating the concept of currying.
+Use the scaffold file provided as the starting point to implement the solution.
+ */
+// function applyDiscount(discountPercentage) {
+//   // Return an inner function
+//   return function (price) {
+//     // Calculate discount amount
+//     let discountAmount = (price * discountPercentage) / 100;
+//     // Calculate final price
+//     let discountedPrice = price - discountAmount;
+//     return discountedPrice.toFixed(2);
+//   };
+
+// }
+
+// // Example usage
+// const tenPercentOff = applyDiscount(10);
+// console.log(tenPercentOff(100)); // 90.00
+// console.log(tenPercentOff(200)); // 180.00
+
+// const fiftyPercentOff = applyDiscount(50);
+// console.log(fiftyPercentOff(100)); // 50.00
+// console.log(fiftyPercentOff(300)); // 150.00
