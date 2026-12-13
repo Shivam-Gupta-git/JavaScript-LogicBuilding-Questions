@@ -898,3 +898,58 @@ Use the scaffold file provided as the starting point to implement the solution.
 // const fiftyPercentOff = applyDiscount(50);
 // console.log(fiftyPercentOff(100)); // 50.00
 // console.log(fiftyPercentOff(300)); // 150.00
+
+/**
+Problem statement
+Write a JavaScript function to find the highest score in an array of student scores. This task involves using the reduce method to iterate through the array and determine the maximum score.
+
+Complete the findHighestScore function that takes an array of scores as input.
+Use the reduce method to find the highest score in the array.
+Ensure your logic handles edge cases, such as arrays with only one element or duplicate highest scores.
+Return the highest score as the output.
+
+Expected Input:
+[85, 90, 78, 88, 76, 95, 89]
+Expected Output:
+95
+
+Test Cases:
+Ensure the function correctly identifies the maximum score from an array of multiple scores.
+Validate that the function returns the only score in the array as the highest.
+Check if the function still returns the correct highest score even when multiple elements have the same maximum value.
+ */
+// let score = [85, 90, 78, 88, 76, 95, 89];
+// function highestScore(score){
+// return score.reduce((highest, current) => {
+//   return current > highest ? current : highest;
+// })
+// }
+// console.log(highestScore(score));
+
+/**Q
+Write a JavaScript function that filters an array of words and returns a new array containing only the words with a length greater than or equal to a specified minimum length. This task will involve using the filter method to implement the logic.
+
+Complete the filterLongWords function that takes two parameters: words (an array of strings) minLength (a number specifying the minimum length of words to be included)
+Use the filter method to return a new array containing words that satisfy the condition.
+Ensure the function handles cases with no matches, varying minLength values, and empty arrays.
+The function should not modify the original array.
+
+Expected Input
+words = ["apple", "banana", "kiwi", "grape", "watermelon"];
+minLength = 5;
+Expected Output
+["apple", "banana", "grape", "watermelon"]
+
+ */
+
+const words = ["apple", "banana", "kiwi", "grape", "watermelon"];
+const minLength = 5;
+
+// Function to filter words based on length
+function filterLongWords(words, minLength) {
+  return words.filter((word) => word.length >= minLength);
+}
+
+// Test the function
+const result = filterLongWords(words, minLength);
+console.log(result);
