@@ -941,15 +941,29 @@ Expected Output
 ["apple", "banana", "grape", "watermelon"]
 
  */
+// const words = ["apple", "banana", "kiwi", "grape", "watermelon"];
+// const minLength = 5;
 
-const words = ["apple", "banana", "kiwi", "grape", "watermelon"];
-const minLength = 5;
+// // Function to filter words based on length
+// function filterLongWords(words, minLength) {
+//   return words.filter((word) => word.length >= minLength);
+// }
 
-// Function to filter words based on length
-function filterLongWords(words, minLength) {
-  return words.filter((word) => word.length >= minLength);
-}
+// // Test the function
+// const result = filterLongWords(words, minLength);
+// console.log(result);
 
-// Test the function
-const result = filterLongWords(words, minLength);
-console.log(result);
+/**
+Q. What will be the output
+ */
+// function Game(name, platform){
+//   this.name = name;
+//   this.platform = platform
+// }
+
+// const fifa = new Game('FIFA 23', 'PlayStation');
+// console.log(fifa);
+
+// console.log(fifa.__proto__ === Game.prototype); // true
+// console.log(fifa.__proto__.__proto__ === Object.prototype); // true
+
