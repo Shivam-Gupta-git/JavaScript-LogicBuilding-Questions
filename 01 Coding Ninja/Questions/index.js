@@ -1004,5 +1004,241 @@ Lastly, modify the login method by using the bind method to create a reusable fu
 
 // loginFunction("wrongUsername", "wrongPassword");
 
+/**---------Q.51
+For this question, you need to refactor the Car Class and its methods into the constructor function.
+
+Note:
+Make sure to keep the methods that were initially prototypal as prototype methods and retain the methods that were originally part of the class as regular methods within the constructor function.
+ */
+// function main(){
+//   function Car (make, model, year, color, mileage){
+//     this.make = make;
+//     this.model = model;
+//     this.year = year;
+//     this.color = color;
+//     this.mileage = mileage;
+//     this.getMake = function(){
+//       return this.make;
+//     }
+
+//   Car.prototype.getModel = function() {
+//     return this.model;
+//   }
+
+//   Car.prototype.getYear = function() {
+//     return this.year;
+//   }
+
+//   Car.prototype.getColor = function() {
+//     return this.color;
+//   }
+
+//   Car.prototype.getMileage = function() {
+//     return this.mileage;
+//   }
+// }
+//   const myCar = new Car("Toyota", "Camry", 2020, "blue", 5000);
+//       console.log(myCar.getMake());
+//       console.log(myCar.getModel());
+//       console.log(myCar.getYear());
+//       console.log(myCar.getColor());
+//       console.log(myCar.getMileage());
+//     //Do not modify the return statement;
+//       return Car;
+//     }
+//     main();
 
 
+/**-----------Q.51 
+Suppose you are building a personal finance application that helps users track their expenses. You want to ensure that the user's financial information is kept private and secure.
+
+
+Objective:-
+
+Create a class called ExpenseTracker with the following private properties:
+expenses (an array of objects, each representing an expense with properties: name, amount, date)
+income (a number representing the user's total income)
+The class should have the following private methods:
+calculateTotalExpenses() - calculate the total expense using the expenses array and returns the total amount. You may use reduce, for loop, or forEach loop to calculate the total amount of expenses.
+The class should have the following public methods:
+addExpense(name, amount, date) - adds a new expense to the expenses array in the form of an object.
+calculateBalance - Returns the balance left after subtracting all the expenses from the income.This method should internally use #calculateTotalExpenses to compute the total expenses.
+The balance is calculated as:
+balance = income - totalExpenses;
+The class should have a constructor that:
+Takes the user's income as a parameter.
+Initializes the private property income with the provided value.
+Initializes the private property expenses as an empty array.
+
+Expected Input:
+const tracker = new ExpenseTracker(5000);
+tracker.addExpense("Rent", 1000, "2021-10-01");
+tracker.addExpense("Groceries", 500, "2021-10-02");
+console.log(tracker.calculateBalance()); 
+
+Expected Output:
+3500
+ */
+// function main() {
+//   class ExpenseTracker {
+//     #expenses;
+//     #income;
+
+//     constructor(income) {
+//       this.#income = income;
+//       this.#expenses = [];
+//     }
+
+//     #calculateTotalExpenses() {
+//       return this.#expenses.reduce((total, expense) => {
+//         return total + expense.amount;
+//       }, 0);
+//     }
+
+//     addExpense(name, amount, date) {
+//       this.#expenses.push({ name, amount, date });
+//     }
+
+//     calculateBalance() {
+//       return this.#income - this.#calculateTotalExpenses();
+//     }
+//   }
+
+//   const tracker = new ExpenseTracker(5000);
+
+//   tracker.addExpense("Rent", 1000, "2021-10-01");
+//   tracker.addExpense("Groceries", 500, "2021-10-02");
+
+//   console.log(tracker.calculateBalance());
+
+//   return ExpenseTracker;
+// }
+
+// main();
+
+
+/**------------Q.52
+what will be the answer
+ */
+// class Animal{
+//   constructor(){
+//     console.log(`Animal Constructor executed`);
+//   }
+// }
+
+// class Dog extends Animal{
+//   constructor(){
+//     super();
+//     console.log(`Dog Constructor executed`);
+//   }
+// }
+// const myDog = new Dog();
+
+/**-------------Q.53
+Suppose you are building a game that involves different types of characters, such as warriors, mages, and archers. Each character has a set of common properties, such as health, strength, and agility, as well as unique properties, such as weapon type, spell type, and arrow type. You want to use constructor functions to create these characters and their properties.
+
+Objective:
+
+1- Create a constructor function called Character that takes has the following properties:
+health (number)
+strength (number)
+agility (number)
+
+2- Create a constructor function for Warrior that inherit Character and has additional property as weaponType(String)
+
+3- Create a constructor function for Mage that inherits Character and have additional property as spellType(String).
+
+4- Create a constructor function for Archer that inherits Character and have additional property as arrowType(String).
+
+5- Create a new constructor function called Hero that inherits from both Warrior and Mage and has its own unique property specialAbility(String).
+
+6- The Hero constructor should take in all the properties of Warrior, Mage, and Character as arguments and set them accordingly.
+
+7- Create a new constructor function called Enemy that inherits from Character and has its own unique property enemyType(String).
+
+Expected Usage:
+let warrior1 = new Warrior(100, 50, 30, "sword");
+let mage1 = new Mage(80, 20, 50, "fireball");
+let archer1 = new Archer(90, 40, 40, "poison");
+let hero1 = new Hero(120, 60, 40, "axe", "ice", "double damage");
+let enemy1 = new Enemy(200, 80, 20, "goblin");
+
+Note:
+The function will be called passing all the parameters required.
+The constructor function should be able to use the inherited constructor function to access and set the values passed as the parameters.
+ */
+// function main() {
+//   // Character constructor function
+//   function Character(health, strength, agility) {
+//     this.health = health;
+//     this.strength = strength;
+//     this.agility = agility;
+//   }
+
+//   // Warrior constructor function
+//   function Warrior(health, strength, agility, weaponType) {
+//     Character.call(this, health, strength, agility);
+//     this.weaponType = weaponType;
+//   }
+
+//   Warrior.prototype = Object.create(Character.prototype);
+//   Warrior.prototype.constructor = Warrior;
+
+//   // Mage constructor function
+//   function Mage(health, strength, agility, spellType) {
+//     Character.call(this, health, strength, agility);
+//     this.spellType = spellType;
+//   }
+
+//   Mage.prototype = Object.create(Character.prototype);
+//   Mage.prototype.constructor = Mage;
+
+//   // Archer constructor function
+//   function Archer(health, strength, agility, arrowType) {
+//     Character.call(this, health, strength, agility);
+//     this.arrowType = arrowType;
+//   }
+
+//   Archer.prototype = Object.create(Character.prototype);
+//   Archer.prototype.constructor = Archer;
+
+//   // Enemy constructor function
+//   function Enemy(health, strength, agility, enemyType) {
+//     Character.call(this, health, strength, agility);
+//     this.enemyType = enemyType;
+//   }
+
+//   Enemy.prototype = Object.create(Character.prototype);
+//   Enemy.prototype.constructor = Enemy;
+
+//   // Hero constructor function
+//   function Hero(health, strength, agility, weaponType, spellType, specialAbility) {
+//     Character.call(this, health, strength, agility);
+//     this.weaponType = weaponType;
+//     this.spellType = spellType;
+//     this.specialAbility = specialAbility;
+//   }
+
+//   Hero.prototype = Object.create(Warrior.prototype);
+//   Hero.prototype.constructor = Hero;
+
+//   // Create objects
+//   let warrior1 = new Warrior(100, 50, 30, "sword");
+//   let mage1 = new Mage(80, 20, 50, "fireball");
+//   let archer1 = new Archer(90, 40, 40, "poison");
+//   let hero1 = new Hero(120, 60, 40, "axe", "ice", "double damage");
+//   let enemy1 = new Enemy(200, 80, 20, "goblin");
+
+//   console.log(warrior1);
+//   console.log(mage1);
+//   console.log(archer1);
+//   console.log(hero1);
+//   console.log(enemy1);
+
+//   return { Character, Hero, Warrior, Mage, Archer, Enemy };
+// }
+
+
+/**------------Q.54
+
+ */
