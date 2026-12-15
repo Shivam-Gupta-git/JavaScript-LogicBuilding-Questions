@@ -814,7 +814,7 @@ Refactor the code to make it a pure function so that instead of modifying the or
 // console.log(strObj.value); // Hello World
 // console.log(newObj.value); // Hll Wrld
 
-/**
+/**------------Q.45
 1. Implement the customMap function without using any built-in higher-order functions (like map, forEach, etc.).
 2. The function should take in two parameters: array (an array of numbers) and callbackFn (A function that takes a number as an argument and returns a transformed number.).
 3. The customMap function should iterate over each element of the input array.
@@ -849,7 +849,7 @@ Refactor the code to make it a pure function so that instead of modifying the or
 // console.log(customMap([2, 3, 4], square));
 
 
-/**
+/**---------------Q.46
 Problem statement
 Write a curried function called applyDiscount to calculate the discounted price of a product. The outer function should take the discount percentage as a parameter, and it should return an inner function that accepts the price of the product. The inner function should calculate and return the discounted price rounded to two decimal places.
 
@@ -899,7 +899,7 @@ Use the scaffold file provided as the starting point to implement the solution.
 // console.log(fiftyPercentOff(100)); // 50.00
 // console.log(fiftyPercentOff(300)); // 150.00
 
-/**
+/**---------------Q.47
 Problem statement
 Write a JavaScript function to find the highest score in an array of student scores. This task involves using the reduce method to iterate through the array and determine the maximum score.
 
@@ -926,7 +926,7 @@ Check if the function still returns the correct highest score even when multiple
 // }
 // console.log(highestScore(score));
 
-/**Q
+/**--------------Q.48
 Write a JavaScript function that filters an array of words and returns a new array containing only the words with a length greater than or equal to a specified minimum length. This task will involve using the filter method to implement the logic.
 
 Complete the filterLongWords function that takes two parameters: words (an array of strings) minLength (a number specifying the minimum length of words to be included)
@@ -953,8 +953,8 @@ Expected Output
 // const result = filterLongWords(words, minLength);
 // console.log(result);
 
-/**
-Q. What will be the output
+/**--------------Q.49
+What will be the output
  */
 // function Game(name, platform){
 //   this.name = name;
@@ -966,4 +966,43 @@ Q. What will be the output
 
 // console.log(fifa.__proto__ === Game.prototype); // true
 // console.log(fifa.__proto__.__proto__ === Object.prototype); // true
+
+/**-------------Q.50
+Q. You are working on a web application that involves managing user authentication.
+Objective:
+Implement the login method on the User prototype.
+This method should take two parameters:username and password.
+The method should check if the provided username and password match the systemCredentials. If they match, it should log "Login successful!" to the console. Otherwise, it should log "Login failed!".
+Lastly, modify the login method by using the bind method to create a reusable function named loginFunction that is bound to the systemCredentials object.
+ */
+// function User(displayName){
+//   this.displayName = displayName
+// }
+
+// const systemCredentials = {
+//   username: "system",
+//   password: "pass123"
+// }
+
+// User.prototype.login = function(username, password){
+//   if(
+//     username === this.username &&
+//     password === this.password
+//   ){
+//     console.log("Login successful!");
+//   }else{
+//     console.log("Login failed!");
+//   }
+// }
+
+
+// const user = new User("John Doe");
+
+// const loginFunction = user.login.bind(systemCredentials);
+
+// loginFunction("system", "pass123");
+
+// loginFunction("wrongUsername", "wrongPassword");
+
+
 
