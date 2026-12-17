@@ -1332,3 +1332,7 @@ Call the setter like a property and assign a value: myAccount.setbalance = 100.
 
 // main();
 
+/**--------------Q.55
+
+ */
+
