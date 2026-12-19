@@ -29,5 +29,3 @@
 
 // let squareOFNum2 = squared(3);
 // console.log(squareOFNum2);
-
-

@@ -108,3 +108,49 @@
 // var x = 10;
 // let x = 10;
 // console.log(x)
+
+
+/******* Practice Questions ********/
+// let a = 10;
+// function test(){
+//   let b = 20;
+//   console.log(a); // 10
+//   console.log(b); // 20
+// }
+// test()
+
+
+// function outer() {
+//   userName = test;
+//   function inner() {
+//     let age = 22; 
+//   }
+//   console.log(age); // ReferenceError
+// }
+// outer() 
+
+
+
+// let x = 100;
+// function first() {
+//     let x = 200;
+//     function second() {
+//         console.log(x);  // 200
+//     }
+//     second();
+// }
+// first();
+
+
+
+// let language = "JavaScript";
+// function show() {
+//     console.log(language);  // JavaScript
+// }
+// function display() {
+//     let language = "React";
+//     show();
+// }
+// display();
+
+
