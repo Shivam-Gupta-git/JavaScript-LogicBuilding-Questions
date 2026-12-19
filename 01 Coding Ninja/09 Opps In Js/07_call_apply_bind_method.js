@@ -31,19 +31,19 @@
 // veh1('bronze', 35)
 
 /************* Object Destructuring ***************/
-const obj = {
-  a: 1,
-  b: 2,
-  c: ['O', 'B', 'J'],
-  d: {value: 'Val'}
-};
+// const obj = {
+//   a: 1,
+//   b: 2,
+//   c: ['O', 'B', 'J'],
+//   d: {value: 'Val'}
+// };
 
-const {a, b, c, d} = obj
-// console.log(a);
-// console.log(b);
-// console.log(c);
-// console.log(d);
+// const {a, b, c, d} = obj
+// // console.log(a);
+// // console.log(b);
+// // console.log(c);
+// // console.log(d);
 
-const {a: a1} = obj;
-console.log(a1); // 1
+// const {a: a1} = obj;
+// console.log(a1); // 1
 

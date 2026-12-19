@@ -79,3 +79,15 @@
 
 // let find2 = numbers.findIndex((num) => num == findNUmber);
 // console.log(find2);
+
+
+let user = {
+  name: "Shivam"
+};
+
+function greet() {
+  console.log("Hello", this.name);
+}
+
+let boundGreet = greet.bind(user);
+boundGreet(); 
