@@ -1336,19 +1336,16 @@ Call the setter like a property and assign a value: myAccount.setbalance = 100.
 
  */
 
-async function getUsers(id) {
-  try {
-      const response = await fetch(
-          `https://jsonplaceholder.typicode.com/users/${id}`
-      );
+// async function getUsers(id) {
+//   try {
+//       const response = await fetch(
+//           `https://jsonplaceholder.typicode.com/users/${id}`
+//       );
+//       const data = await response.json();
 
-      const data = await response.json();
-
-      console.log(data);
-
-  } catch (error) {
-      console.log("Error:", error);
-  }
-}
-
-getUsers(1);
+//       console.log(data);
+//   } catch (error) {
+//       console.log("Error:", error);
+//   }
+// }
+// getUsers(1);
